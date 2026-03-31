@@ -1,0 +1,22 @@
+{
+  "name": "pi-research-agent",
+  "version": "1.0.0",
+  "description": "Research agent skill for pi — searches academic papers from Semantic Scholar, arXiv, and OpenAlex, extracts key findings, and suggests implementations.",
+  "keywords": [
+    "pi-package",
+    "research",
+    "academic-papers",
+    "semantic-scholar",
+    "arxiv",
+    "openalex"
+  ],
+  "license": "MIT",
+  "author": "Fabian Hinsencamp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hinsencamp/pi-research-agent"
+  },
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
